@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1132918 -FinalTerm</title>
+<link rel="stylesheet" href="sty.css">
+</head>
+<body>
+<div class="game-container">
+    <h1>九路圍棋</h1>
+    <div class="status" id="status">🖤 黑棋先手</div>
+    <canvas id="board" width="450" height="450"></canvas>
+    <div class="controls">
+        <button onclick="game.undoMove()" id="undoBtn">悔棋</button>
+        <button onclick="newGame()">新局</button>
+        <button id="passBtn" onclick="game.pass()">讓子</button>
+        
+    </div>
+    <div class="score">
+        <div>黑棋: <span id="blackScore">0</span></div>
+        <div>白棋: <span id="whiteScore">0</span></div>
+    </div>
+    <div id="passInfo">連續讓子: <span id="passCount">0</span>/2</div>
+</div>
+<script src="sj.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
